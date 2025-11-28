@@ -1,0 +1,90 @@
+uid=25_0 RootWebArea "GoMeter - 性能测试工具" url="http://localhost:3000/"
+  uid=25_1 heading "GO GoMeter" level="1"
+  uid=25_2 button
+  uid=25_3 textbox "搜索请求..."
+  uid=25_4 StaticText "默认集合"
+  uid=25_5 button "POST 获取用户信息 (Get User)"
+  uid=25_6 button "POST 创建帖子 (Create Post)"
+  uid=25_7 StaticText "Go Backend Disconnected"
+  uid=25_8 combobox haspopup="menu" value="POST"
+    uid=25_9 option "GET" value="GET"
+    uid=25_10 option "POST" selectable selected value="POST"
+    uid=25_11 option "PUT" value="PUT"
+    uid=25_12 option "DELETE" value="DELETE"
+    uid=25_13 option "PATCH" value="PATCH"
+  uid=25_14 textbox "Enter Request URL" value="http://localhost:8082/api/foreignApi/allOperate"
+  uid=25_15 button "发送"
+  uid=25_16 button
+  uid=25_17 button "Params"
+  uid=25_18 button "Headers"
+  uid=25_19 button "Body"
+  uid=25_20 button "前置脚本 (Pre)"
+  uid=25_21 button "后置脚本 (Post)"
+  uid=25_22 radio "none"
+  uid=25_23 radio "JSON" checked
+  uid=25_24 radio "form-data"
+  uid=25_25 textbox "{ "key": "value" }" focusable focused multiline value="{
+    "authentication": {
+        "timeStamp": "{{timestamp}}",
+        "agentCode": "{{agentCode}}",
+        "serviceName": "bookOrder",
+        "sign": "{{sign}}"
+    },
+    "bodyInfo": {
+        "agentOrderCode": "80001202511270000004",
+        "autoPay": 0,
+        "callBackUrl": "https://test.jiaximngtmc.com/vtour/resource/lytrain/callback/bookingCallback",
+        "contactMobile": "18600000000",
+        "contactName": "孔测试",
+        "orderTime": "2025-11-30 14:17:49",
+        "password": "kky987654",
+        "routes": [
+            {
+                "acceptNoSeat": 0,
+                "arriveTime": "2025-12-09 05:17:00",
+                "dayDiff": 0,
+                "departTime": "2025-12-09 04:42:00",
+                "fromStationCode": "CSQ",
+                "fromStationName": "长沙",
+                "isQuietSeat": 0,
+                "passengers": [
+                    {
+                        "mobile": "17701250131",
+                        "papersNumber": "410881198701194018",
+                        "papersType": "1",
+                        "passengerName": "孔扩渊",
+                        "passengerType": 1,
+                        "ticketPrice": "11"
+                    }
+                ],
+                "routeType": 1,
+                "seatClass": "硬座",
+                "seatCode": "1",
+                "ticketPrice": 11,
+                "toStationCode": "ZZQ",
+                "toStationName": "株洲",
+                "trainDate": "2025-12-09",
+                "trainNumber": "T145"
+            }
+        ],
+        "username": "langzikky"
+    }
+}"
+  uid=25_26 button "响应控制台 (Response)"
+  uid=25_27 button "性能监控 (Performance)"
+  uid=25_28 StaticText "200"
+  uid=25_29 StaticText "17"
+  uid=25_30 StaticText "ms"
+  uid=25_31 StaticText "46"
+  uid=25_32 StaticText " B"
+  uid=25_33 button "Response Body"
+  uid=25_34 button "Response Headers"
+  uid=25_35 button "Actual Request"
+  uid=25_36 StaticText "{
+  "code": "1008",
+  "message": "报文异常",
+  "result": null
+}"
+  uid=25_37 StaticText "GoMeter Web Client"
+  uid=25_38 StaticText "Ready"
+  uid=25_39 StaticText "req_1"

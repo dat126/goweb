@@ -1,0 +1,540 @@
+uid=26_0 RootWebArea "GoMeter - 性能测试工具" url="http://localhost:3000/"
+  uid=26_1 ignored
+    uid=26_2 ignored
+      uid=26_3 generic
+        uid=26_4 ignored
+          uid=26_5 ignored
+            uid=26_6 ignored
+              uid=26_7 heading "GO GoMeter" level="1"
+                uid=26_8 ignored
+                  uid=26_9 StaticText "GO"
+                    uid=26_10 InlineTextBox "GO"
+                uid=26_11 StaticText "GoMeter"
+                  uid=26_12 InlineTextBox "GoMeter"
+              uid=26_13 button
+            uid=26_14 ignored
+              uid=26_15 generic
+                uid=26_16 textbox "搜索请求..."
+                  uid=26_17 ignored
+                  uid=26_18 generic
+            uid=26_19 ignored
+              uid=26_20 ignored
+                uid=26_21 ignored
+                  uid=26_22 StaticText "默认集合"
+                    uid=26_23 InlineTextBox "默认集合"
+              uid=26_24 list
+                uid=26_25 listitem level="1"
+                  uid=26_26 button "POST 获取用户信息 (Get User)"
+                    uid=26_27 ignored
+                      uid=26_28 StaticText "POST"
+                        uid=26_29 InlineTextBox "POST"
+                    uid=26_30 ignored
+                      uid=26_31 StaticText "获取用户信息 (Get User)"
+                        uid=26_32 InlineTextBox "获取用户信息 (Get User)"
+                        uid=26_33 InlineTextBox "获取用户信息 (Get Us"
+                        uid=26_34 InlineTextBox "…"
+                uid=26_35 listitem level="1"
+                  uid=26_36 button "POST 创建帖子 (Create Post)"
+                    uid=26_37 ignored
+                      uid=26_38 StaticText "POST"
+                        uid=26_39 InlineTextBox "POST"
+                    uid=26_40 ignored
+                      uid=26_41 StaticText "创建帖子 (Create Post)"
+                        uid=26_42 InlineTextBox "创建帖子 (Create Post)"
+            uid=26_43 generic
+              uid=26_44 StaticText "Go Backend Disconnected"
+                uid=26_45 InlineTextBox "Go Backend Disconnected"
+          uid=26_46 ignored
+            uid=26_47 ignored
+              uid=26_48 ignored
+                uid=26_49 ignored
+                  uid=26_50 ignored
+                    uid=26_51 ignored
+                      uid=26_52 combobox haspopup="menu" value="POST"
+                        uid=26_53 MenuListPopup
+                          uid=26_54 option "GET" value="GET"
+                          uid=26_55 option "POST" selectable selected value="POST"
+                          uid=26_56 option "PUT" value="PUT"
+                          uid=26_57 option "DELETE" value="DELETE"
+                          uid=26_58 option "PATCH" value="PATCH"
+                      uid=26_59 textbox "Enter Request URL" value="http://localhost:8082/api/foreignApi/allOperate"
+                        uid=26_60 ignored
+                        uid=26_61 generic
+                          uid=26_62 StaticText "http://localhost:8082/api/foreignApi/allOperate"
+                            uid=26_63 InlineTextBox "http://localhost:8082/api/foreignApi/allOperate"
+                    uid=26_64 button "发送"
+                      uid=26_65 StaticText "发送"
+                        uid=26_66 InlineTextBox "发送"
+                    uid=26_67 button
+                  uid=26_68 ignored
+                    uid=26_69 button "Params"
+                      uid=26_70 StaticText "Params"
+                        uid=26_71 InlineTextBox "Params"
+                    uid=26_72 button "Headers"
+                      uid=26_73 StaticText "Headers"
+                        uid=26_74 InlineTextBox "Headers"
+                    uid=26_75 button "Body"
+                      uid=26_76 StaticText "Body"
+                        uid=26_77 InlineTextBox "Body"
+                    uid=26_78 button "前置脚本 (Pre)"
+                      uid=26_79 StaticText "前置脚本 (Pre)"
+                        uid=26_80 InlineTextBox "前置脚本 (Pre)"
+                    uid=26_81 button "后置脚本 (Post)"
+                      uid=26_82 StaticText "后置脚本 (Post)"
+                        uid=26_83 InlineTextBox "后置脚本 (Post)"
+                  uid=26_84 ignored
+                    uid=26_85 ignored
+                      uid=26_86 ignored
+                        uid=26_87 ignored
+                          uid=26_88 radio "none"
+                          uid=26_89 ignored
+                        uid=26_90 ignored
+                          uid=26_91 radio "JSON" checked
+                          uid=26_92 ignored
+                        uid=26_93 ignored
+                          uid=26_94 radio "form-data"
+                          uid=26_95 ignored
+                      uid=26_96 textbox "{ "key": "value" }" focusable focused multiline value="{
+    "authentication": {
+        "timeStamp": "{{timestamp}}",
+        "agentCode": "{{agentCode}}",
+        "serviceName": "bookOrder",
+        "sign": "{{sign}}"
+    },
+    "bodyInfo": {
+        "agentOrderCode": "80001202511270000004",
+        "autoPay": 0,
+        "callBackUrl": "https://test.jiaximngtmc.com/vtour/resource/lytrain/callback/bookingCallback",
+        "contactMobile": "18600000000",
+        "contactName": "孔测试",
+        "orderTime": "2025-11-30 14:17:49",
+        "password": "kky987654",
+        "routes": [
+            {
+                "acceptNoSeat": 0,
+                "arriveTime": "2025-12-09 05:17:00",
+                "dayDiff": 0,
+                "departTime": "2025-12-09 04:42:00",
+                "fromStationCode": "CSQ",
+                "fromStationName": "长沙",
+                "isQuietSeat": 0,
+                "passengers": [
+                    {
+                        "mobile": "17701250131",
+                        "papersNumber": "410881198701194018",
+                        "papersType": "1",
+                        "passengerName": "孔扩渊",
+                        "passengerType": 1,
+                        "ticketPrice": "11"
+                    }
+                ],
+                "routeType": 1,
+                "seatClass": "硬座",
+                "seatCode": "1",
+                "ticketPrice": 11,
+                "toStationCode": "ZZQ",
+                "toStationName": "株洲",
+                "trainDate": "2025-12-09",
+                "trainNumber": "T145"
+            }
+        ],
+        "username": "langzikky"
+    }
+}"
+                        uid=26_97 ignored
+                        uid=26_98 generic
+                          uid=26_99 StaticText "{"
+                            uid=26_100 InlineTextBox "{"
+                          uid=26_101 LineBreak "
+"
+                            uid=26_102 InlineTextBox "
+"
+                          uid=26_103 StaticText "    "authentication": {"
+                            uid=26_104 InlineTextBox "    "
+                            uid=26_105 InlineTextBox ""authentication": {"
+                          uid=26_106 LineBreak "
+"
+                            uid=26_107 InlineTextBox "
+"
+                          uid=26_108 StaticText "        "timeStamp": "{{timestamp}}","
+                            uid=26_109 InlineTextBox "        "
+                            uid=26_110 InlineTextBox ""timeStamp": "{{timestamp}}","
+                          uid=26_111 LineBreak "
+"
+                            uid=26_112 InlineTextBox "
+"
+                          uid=26_113 StaticText "        "agentCode": "{{agentCode}}","
+                            uid=26_114 InlineTextBox "        "
+                            uid=26_115 InlineTextBox ""agentCode": "{{agentCode}}","
+                          uid=26_116 LineBreak "
+"
+                            uid=26_117 InlineTextBox "
+"
+                          uid=26_118 StaticText "        "serviceName": "bookOrder","
+                            uid=26_119 InlineTextBox "        "
+                            uid=26_120 InlineTextBox ""serviceName": "bookOrder","
+                          uid=26_121 LineBreak "
+"
+                            uid=26_122 InlineTextBox "
+"
+                          uid=26_123 StaticText "        "sign": "{{sign}}""
+                            uid=26_124 InlineTextBox "        "
+                            uid=26_125 InlineTextBox ""sign": "{{sign}}""
+                          uid=26_126 LineBreak "
+"
+                            uid=26_127 InlineTextBox "
+"
+                          uid=26_128 StaticText "    },"
+                            uid=26_129 InlineTextBox "    "
+                            uid=26_130 InlineTextBox "},"
+                          uid=26_131 LineBreak "
+"
+                            uid=26_132 InlineTextBox "
+"
+                          uid=26_133 StaticText "    "bodyInfo": {"
+                            uid=26_134 InlineTextBox "    "
+                            uid=26_135 InlineTextBox ""bodyInfo": {"
+                          uid=26_136 LineBreak "
+"
+                            uid=26_137 InlineTextBox "
+"
+                          uid=26_138 StaticText "        "agentOrderCode": "80001202511270000004","
+                            uid=26_139 InlineTextBox "        "
+                            uid=26_140 InlineTextBox ""agentOrderCode": "80001202511270000004","
+                          uid=26_141 LineBreak "
+"
+                            uid=26_142 InlineTextBox "
+"
+                          uid=26_143 StaticText "        "autoPay": 0,"
+                            uid=26_144 InlineTextBox "        "
+                            uid=26_145 InlineTextBox ""autoPay": 0,"
+                          uid=26_146 LineBreak "
+"
+                            uid=26_147 InlineTextBox "
+"
+                          uid=26_148 StaticText "        "callBackUrl": "https://test.jiaximngtmc.com/vtour/resource/lytrain/callback/bookingCallback","
+                            uid=26_149 InlineTextBox "        "
+                            uid=26_150 InlineTextBox ""callBackUrl":"
+                            uid=26_151 InlineTextBox " "
+                            uid=26_152 InlineTextBox ""https://test.jiaximngtmc.com/vtour/resource/lytrain/callback/bookin"
+                            uid=26_153 InlineTextBox "gCallback","
+                          uid=26_154 LineBreak "
+"
+                            uid=26_155 InlineTextBox "
+"
+                          uid=26_156 StaticText "        "contactMobile": "18600000000","
+                            uid=26_157 InlineTextBox "        "
+                            uid=26_158 InlineTextBox ""contactMobile": "18600000000","
+                          uid=26_159 LineBreak "
+"
+                            uid=26_160 InlineTextBox "
+"
+                          uid=26_161 StaticText "        "contactName": "孔测试","
+                            uid=26_162 InlineTextBox "        "
+                            uid=26_163 InlineTextBox ""contactName": "孔测试","
+                          uid=26_164 LineBreak "
+"
+                            uid=26_165 InlineTextBox "
+"
+                          uid=26_166 StaticText "        "orderTime": "2025-11-30 14:17:49","
+                            uid=26_167 InlineTextBox "        "
+                            uid=26_168 InlineTextBox ""orderTime": "2025-11-30 14:17:49","
+                          uid=26_169 LineBreak "
+"
+                            uid=26_170 InlineTextBox "
+"
+                          uid=26_171 StaticText "        "password": "kky987654","
+                            uid=26_172 InlineTextBox "        "
+                            uid=26_173 InlineTextBox ""password": "kky987654","
+                          uid=26_174 LineBreak "
+"
+                            uid=26_175 InlineTextBox "
+"
+                          uid=26_176 StaticText "        "routes": ["
+                            uid=26_177 InlineTextBox "        "
+                            uid=26_178 InlineTextBox ""routes": ["
+                          uid=26_179 LineBreak "
+"
+                            uid=26_180 InlineTextBox "
+"
+                          uid=26_181 StaticText "            {"
+                            uid=26_182 InlineTextBox "            "
+                            uid=26_183 InlineTextBox "{"
+                          uid=26_184 LineBreak "
+"
+                            uid=26_185 InlineTextBox "
+"
+                          uid=26_186 StaticText "                "acceptNoSeat": 0,"
+                            uid=26_187 InlineTextBox "                "
+                            uid=26_188 InlineTextBox ""acceptNoSeat": 0,"
+                          uid=26_189 LineBreak "
+"
+                            uid=26_190 InlineTextBox "
+"
+                          uid=26_191 StaticText "                "arriveTime": "2025-12-09 05:17:00","
+                            uid=26_192 InlineTextBox "                "
+                            uid=26_193 InlineTextBox ""arriveTime": "2025-12-09 05:17:00","
+                          uid=26_194 LineBreak "
+"
+                            uid=26_195 InlineTextBox "
+"
+                          uid=26_196 StaticText "                "dayDiff": 0,"
+                            uid=26_197 InlineTextBox "                "
+                            uid=26_198 InlineTextBox ""dayDiff": 0,"
+                          uid=26_199 LineBreak "
+"
+                            uid=26_200 InlineTextBox "
+"
+                          uid=26_201 StaticText "                "departTime": "2025-12-09 04:42:00","
+                            uid=26_202 InlineTextBox "                "
+                            uid=26_203 InlineTextBox ""departTime": "2025-12-09 04:42:00","
+                          uid=26_204 LineBreak "
+"
+                            uid=26_205 InlineTextBox "
+"
+                          uid=26_206 StaticText "                "fromStationCode": "CSQ","
+                            uid=26_207 InlineTextBox "                "
+                            uid=26_208 InlineTextBox ""fromStationCode": "CSQ","
+                          uid=26_209 LineBreak "
+"
+                            uid=26_210 InlineTextBox "
+"
+                          uid=26_211 StaticText "                "fromStationName": "长沙","
+                            uid=26_212 InlineTextBox "                "
+                            uid=26_213 InlineTextBox ""fromStationName": "长沙","
+                          uid=26_214 LineBreak "
+"
+                            uid=26_215 InlineTextBox "
+"
+                          uid=26_216 StaticText "                "isQuietSeat": 0,"
+                            uid=26_217 InlineTextBox "                "
+                            uid=26_218 InlineTextBox ""isQuietSeat": 0,"
+                          uid=26_219 LineBreak "
+"
+                            uid=26_220 InlineTextBox "
+"
+                          uid=26_221 StaticText "                "passengers": ["
+                            uid=26_222 InlineTextBox "                "
+                            uid=26_223 InlineTextBox ""passengers": ["
+                          uid=26_224 LineBreak "
+"
+                            uid=26_225 InlineTextBox "
+"
+                          uid=26_226 StaticText "                    {"
+                            uid=26_227 InlineTextBox "                    "
+                            uid=26_228 InlineTextBox "{"
+                          uid=26_229 LineBreak "
+"
+                            uid=26_230 InlineTextBox "
+"
+                          uid=26_231 StaticText "                        "mobile": "17701250131","
+                            uid=26_232 InlineTextBox "                        "
+                            uid=26_233 InlineTextBox ""mobile": "17701250131","
+                          uid=26_234 LineBreak "
+"
+                            uid=26_235 InlineTextBox "
+"
+                          uid=26_236 StaticText "                        "papersNumber": "410881198701194018","
+                            uid=26_237 InlineTextBox "                        "
+                            uid=26_238 InlineTextBox ""papersNumber": "410881198701194018","
+                          uid=26_239 LineBreak "
+"
+                            uid=26_240 InlineTextBox "
+"
+                          uid=26_241 StaticText "                        "papersType": "1","
+                            uid=26_242 InlineTextBox "                        "
+                            uid=26_243 InlineTextBox ""papersType": "1","
+                          uid=26_244 LineBreak "
+"
+                            uid=26_245 InlineTextBox "
+"
+                          uid=26_246 StaticText "                        "passengerName": "孔扩渊","
+                            uid=26_247 InlineTextBox "                        "
+                            uid=26_248 InlineTextBox ""passengerName": "孔扩渊","
+                          uid=26_249 LineBreak "
+"
+                            uid=26_250 InlineTextBox "
+"
+                          uid=26_251 StaticText "                        "passengerType": 1,"
+                            uid=26_252 InlineTextBox "                        "
+                            uid=26_253 InlineTextBox ""passengerType": 1,"
+                          uid=26_254 LineBreak "
+"
+                            uid=26_255 InlineTextBox "
+"
+                          uid=26_256 StaticText "                        "ticketPrice": "11""
+                            uid=26_257 InlineTextBox "                        "
+                            uid=26_258 InlineTextBox ""ticketPrice": "11""
+                          uid=26_259 LineBreak "
+"
+                            uid=26_260 InlineTextBox "
+"
+                          uid=26_261 StaticText "                    }"
+                            uid=26_262 InlineTextBox "                    "
+                            uid=26_263 InlineTextBox "}"
+                          uid=26_264 LineBreak "
+"
+                            uid=26_265 InlineTextBox "
+"
+                          uid=26_266 StaticText "                ],"
+                            uid=26_267 InlineTextBox "                "
+                            uid=26_268 InlineTextBox "],"
+                          uid=26_269 LineBreak "
+"
+                            uid=26_270 InlineTextBox "
+"
+                          uid=26_271 StaticText "                "routeType": 1,"
+                            uid=26_272 InlineTextBox "                "
+                            uid=26_273 InlineTextBox ""routeType": 1,"
+                          uid=26_274 LineBreak "
+"
+                            uid=26_275 InlineTextBox "
+"
+                          uid=26_276 StaticText "                "seatClass": "硬座","
+                            uid=26_277 InlineTextBox "                "
+                            uid=26_278 InlineTextBox ""seatClass": "硬座","
+                          uid=26_279 LineBreak "
+"
+                            uid=26_280 InlineTextBox "
+"
+                          uid=26_281 StaticText "                "seatCode": "1","
+                            uid=26_282 InlineTextBox "                "
+                            uid=26_283 InlineTextBox ""seatCode": "1","
+                          uid=26_284 LineBreak "
+"
+                            uid=26_285 InlineTextBox "
+"
+                          uid=26_286 StaticText "                "ticketPrice": 11,"
+                            uid=26_287 InlineTextBox "                "
+                            uid=26_288 InlineTextBox ""ticketPrice": 11,"
+                          uid=26_289 LineBreak "
+"
+                            uid=26_290 InlineTextBox "
+"
+                          uid=26_291 StaticText "                "toStationCode": "ZZQ","
+                            uid=26_292 InlineTextBox "                "
+                            uid=26_293 InlineTextBox ""toStationCode": "ZZQ","
+                          uid=26_294 LineBreak "
+"
+                            uid=26_295 InlineTextBox "
+"
+                          uid=26_296 StaticText "                "toStationName": "株洲","
+                            uid=26_297 InlineTextBox "                "
+                            uid=26_298 InlineTextBox ""toStationName": "株洲","
+                          uid=26_299 LineBreak "
+"
+                            uid=26_300 InlineTextBox "
+"
+                          uid=26_301 StaticText "                "trainDate": "2025-12-09","
+                            uid=26_302 InlineTextBox "                "
+                            uid=26_303 InlineTextBox ""trainDate": "2025-12-09","
+                          uid=26_304 LineBreak "
+"
+                            uid=26_305 InlineTextBox "
+"
+                          uid=26_306 StaticText "                "trainNumber": "T145""
+                            uid=26_307 InlineTextBox "                "
+                            uid=26_308 InlineTextBox ""trainNumber": "T145""
+                          uid=26_309 LineBreak "
+"
+                            uid=26_310 InlineTextBox "
+"
+                          uid=26_311 StaticText "            }"
+                            uid=26_312 InlineTextBox "            "
+                            uid=26_313 InlineTextBox "}"
+                          uid=26_314 LineBreak "
+"
+                            uid=26_315 InlineTextBox "
+"
+                          uid=26_316 StaticText "        ],"
+                            uid=26_317 InlineTextBox "        "
+                            uid=26_318 InlineTextBox "],"
+                          uid=26_319 LineBreak "
+"
+                            uid=26_320 InlineTextBox "
+"
+                          uid=26_321 StaticText "        "username": "langzikky""
+                            uid=26_322 InlineTextBox "        "
+                            uid=26_323 InlineTextBox ""username": "langzikky""
+                          uid=26_324 LineBreak "
+"
+                            uid=26_325 InlineTextBox "
+"
+                          uid=26_326 StaticText "    }"
+                            uid=26_327 InlineTextBox "    "
+                            uid=26_328 InlineTextBox "}"
+                          uid=26_329 LineBreak "
+"
+                            uid=26_330 InlineTextBox "
+"
+                          uid=26_331 StaticText "}"
+                            uid=26_332 InlineTextBox "}"
+              uid=26_333 ignored
+                uid=26_334 ignored
+                  uid=26_335 button "响应控制台 (Response)"
+                    uid=26_336 StaticText "响应控制台 (Response)"
+                      uid=26_337 InlineTextBox "响应控制台 (Response)"
+                  uid=26_338 button "性能监控 (Performance)"
+                    uid=26_339 StaticText "性能监控 (Performance)"
+                      uid=26_340 InlineTextBox "性能监控 (Performance)"
+                uid=26_341 ignored
+                  uid=26_342 ignored
+                    uid=26_343 ignored
+                      uid=26_344 ignored
+                        uid=26_345 ignored
+                          uid=26_346 StaticText "200"
+                            uid=26_347 InlineTextBox "200"
+                        uid=26_348 ignored
+                          uid=26_349 StaticText "17"
+                            uid=26_350 InlineTextBox "17"
+                          uid=26_351 StaticText "ms"
+                            uid=26_352 InlineTextBox "ms"
+                        uid=26_353 ignored
+                          uid=26_354 StaticText "46"
+                            uid=26_355 InlineTextBox "46"
+                          uid=26_356 StaticText " B"
+                            uid=26_357 InlineTextBox " B"
+                      uid=26_358 ignored
+                        uid=26_359 button "Response Body"
+                          uid=26_360 StaticText "Response Body"
+                            uid=26_361 InlineTextBox "Response Body"
+                        uid=26_362 button "Response Headers"
+                          uid=26_363 StaticText "Response Headers"
+                            uid=26_364 InlineTextBox "Response Headers"
+                        uid=26_365 button "Actual Request"
+                          uid=26_366 StaticText "Actual Request"
+                            uid=26_367 InlineTextBox "Actual Request"
+                      uid=26_368 generic
+                        uid=26_369 generic
+                          uid=26_370 StaticText "{
+  "code": "1008",
+  "message": "报文异常",
+  "result": null
+}"
+                            uid=26_371 InlineTextBox "{"
+                            uid=26_372 InlineTextBox "
+"
+                            uid=26_373 InlineTextBox "  "
+                            uid=26_374 InlineTextBox ""code": "1008","
+                            uid=26_375 InlineTextBox "
+"
+                            uid=26_376 InlineTextBox "  "
+                            uid=26_377 InlineTextBox ""message": "报文异常","
+                            uid=26_378 InlineTextBox "
+"
+                            uid=26_379 InlineTextBox "  "
+                            uid=26_380 InlineTextBox ""result": null"
+                            uid=26_381 InlineTextBox "
+"
+                            uid=26_382 InlineTextBox "}"
+            uid=26_383 ignored
+              uid=26_384 ignored
+                uid=26_385 ignored
+                  uid=26_386 StaticText "GoMeter Web Client"
+                    uid=26_387 InlineTextBox "GoMeter Web Client"
+                uid=26_388 ignored
+                  uid=26_389 StaticText "Ready"
+                    uid=26_390 InlineTextBox "Ready"
+              uid=26_391 generic
+                uid=26_392 StaticText "req_1"
+                  uid=26_393 InlineTextBox "req_1"

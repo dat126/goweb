@@ -1,0 +1,5 @@
+{
+  "name": "GoMeter Web",
+  "description": "A modern, high-performance API testing tool interface inspired by JMeter. Features request management, script editing, and real-time performance metrics visualization.",
+  "requestFramePermissions": []
+}
